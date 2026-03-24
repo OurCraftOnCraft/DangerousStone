@@ -1,0 +1,8 @@
+Manifest-Version: 1.0
+Specification-Title: dangerousstone
+Specification-Vendor: OurCraftOnCraft
+Specification-Version: 1
+Implementation-Title: dangerousstone
+Implementation-Version: 1.0.0
+Implementation-Vendor: OurCraftOnCraft
+

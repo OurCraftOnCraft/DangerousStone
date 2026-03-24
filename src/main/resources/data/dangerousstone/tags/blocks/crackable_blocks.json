@@ -1,0 +1,22 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:stone",
+    "minecraft:cobblestone",
+    "minecraft:stone_bricks",
+    "minecraft:mossy_stone_bricks",
+    "minecraft:chiseled_stone_bricks",
+    "minecraft:cracked_stone_bricks",
+    "minecraft:tuff",
+    "minecraft:andesite",
+    "minecraft:blue_ice",
+    "minecraft:packed_ice",
+    "minecraft:ice",
+    "minecraft:deepslate",
+    "minecraft:cobbled_deepslate",
+    "minecraft:magma_block"
+  ]
+}
+
+
+

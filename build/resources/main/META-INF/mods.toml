@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="dangerousstone"
+version="1.0.0"
+displayName="Dangerous Stone"
+description='''
+A mod that adds dangerous crack propagation when breaking stone blocks.
+Cracks spread through stone and cobblestone, transforming them into gravel,
+but are stopped by wood support structures.
+'''
+authors="OurCraftOnCraft"
+
+[[dependencies.dangerousstone]]
+modId="forge"
+mandatory=true
+versionRange="[47.4.0,)"
+
+[[dependencies.dangerousstone]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+
+
